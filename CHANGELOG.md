@@ -1,6 +1,10 @@
 ### next
 
-* Added Ruby 4.1 support (#33)
+* TODO: Replace this bullet point with an actual description of a change.
+
+### 2.16.0 (28 December 2026)
+
+* Added Ruby 4.1 support ([#33](https://github.com/hausgold/boltless/pull/33))
 
 ### 2.15.0 (28 September 2026)
 
